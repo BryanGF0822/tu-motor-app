@@ -1,0 +1,27 @@
+AGENTS.md
+
+# macOS
+.DS_Store
+
+# Xcode: datos de usuario y builds
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+
+# Secretos (URL / anon key de Supabase, etc.)
+Config/Secrets.xcconfig
+*.env
+.env*
+
+# Claude Code: ajustes locales
+.claude/settings.local.json

@@ -1,0 +1,68 @@
+# SwiftLint · TuMotor
+# Docs: https://realm.github.io/SwiftLint/rule-directory.html
+
+included:
+  - TuMotor
+  - TuMotorTests
+  - TuMotorUITests
+
+excluded:
+  - "**/.build"
+  - "**/Assets.xcassets"
+  - "**/*.generated.swift"
+
+# Reglas opt-in recomendadas para un proyecto MVVM + Clean
+opt_in_rules:
+  - empty_count
+  - empty_string
+  - first_where
+  - contains_over_first_not_nil
+  - last_where
+  - sorted_first_last
+  - toggle_bool
+  - redundant_nil_coalescing
+  - closure_spacing
+  - collection_alignment
+  - explicit_init
+  - fatal_error_message
+  - force_unwrapping
+  - implicitly_unwrapped_optional
+  - modifier_order
+  - operator_usage_whitespace
+  - overridden_super_call
+  - prohibited_super_call
+  - vertical_parameter_alignment_on_call
+  - vertical_whitespace_closing_braces
+  - yoda_condition
+
+analyzer_rules:
+  - unused_import
+
+line_length:
+  warning: 120
+  error: 160
+  ignores_comments: true
+  ignores_urls: true
+
+type_body_length:
+  warning: 300
+  error: 400
+
+file_length:
+  warning: 400
+  error: 600
+  ignore_comment_only_lines: true
+
+function_body_length:
+  warning: 60
+  error: 100
+
+identifier_name:
+  min_length: 2
+  excluded: [id, x, y, i, to, at, db]
+
+# force_unwrapping como warning para no bloquear el arranque; súbelo a error cuando el proyecto madure.
+force_unwrapping:
+  severity: warning
+
+reporter: "xcode"

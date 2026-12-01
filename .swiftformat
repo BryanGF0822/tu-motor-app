@@ -1,0 +1,32 @@
+# SwiftFormat · TuMotor
+# Docs: https://github.com/nicklockwood/SwiftFormat/blob/main/Rules.md
+
+--swiftversion 6.2
+
+# Ámbito
+--exclude **/Assets.xcassets,**/.build
+
+# Estilo
+--indent 4
+--maxwidth 120
+--wraparguments before-first
+--wrapparameters before-first
+--wrapcollections before-first
+--closingparen balanced
+--commas inline
+--trimwhitespace always
+--semicolons never
+--self remove
+--importgrouping testable-bottom
+--stripunusedargs closure-only
+
+# Marcas y orden
+--marktypes never
+--extensionacl on-declarations
+
+# Reglas activadas explícitamente
+--enable isEmpty
+--enable blankLinesBetweenScopes
+--enable redundantReturn
+--enable sortImports
+--enable wrapMultilineStatementBraces
