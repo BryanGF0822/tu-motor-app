@@ -19,7 +19,7 @@ build/
 Packages/
 
 # Secretos (URL / anon key de Supabase, etc.)
-Config/Secrets.xcconfig
+TuMotor/App/Secrets.plist
 *.env
 .env*
 

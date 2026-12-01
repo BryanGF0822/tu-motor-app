@@ -4,7 +4,8 @@ Implementa los protocolos de repositorio definidos en `Domain/Repositories`.
 Traduce entre modelos de persistencia/red y las entidades del dominio.
 
 - **Local/** — Modelos `@Model` de **SwiftData** (fuente de verdad · offline-first).
-- **Remote/** — DTOs y cliente de **Supabase** (`Codable`). Se añadirá al integrar el backend.
+- **Remote/** — Integración con **Supabase**: `SupabaseConfig` (lee `App/Secrets.plist`) y
+  `SupabaseAuthRepository` (Auth email + contraseña). Aquí irán los DTOs `Codable` de la sync.
 - **Repositories/** — Implementaciones concretas (`VehicleRepositoryImpl`) que combinan Local + Remote.
 
 ## Estrategia de sync (SwiftData como fuente de verdad)

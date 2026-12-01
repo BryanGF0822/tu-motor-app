@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1CA5B0000000000000000001 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 1CA5B0000000000000000003 /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1C8106F52FF5DC3400586B58 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -69,6 +73,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1CA5B0000000000000000001 /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -129,6 +134,7 @@
 			);
 			name = TuMotor;
 			packageProductDependencies = (
+				1CA5B0000000000000000003 /* Supabase */,
 			);
 			productName = TuMotor;
 			productReference = 1C8106E52FF5DC2F00586B58 /* TuMotor.app */;
@@ -212,6 +218,9 @@
 			);
 			mainGroup = 1C8106DC2FF5DC2F00586B58;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1CA5B0000000000000000002 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1C8106E62FF5DC2F00586B58 /* Products */;
 			projectDirPath = "";
@@ -587,6 +596,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1CA5B0000000000000000002 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.55.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1CA5B0000000000000000003 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1CA5B0000000000000000002 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1C8106DD2FF5DC2F00586B58 /* Project object */;
 }
